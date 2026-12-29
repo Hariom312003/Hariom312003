@@ -82,7 +82,14 @@ A Chrome extension that answers questions about the page you are reading and sho
 
 ## Research and education
 
-My M.Tech thesis is on low-light image enhancement with CNN-Transformer networks, evaluated with PSNR, SSIM and LPIPS.
+### CovHVI, my M.Tech thesis
+
+Noise-covariance-guided low-light image enhancement in the HVI colour space. CovHVI adds a small module to [HVI-CIDNet](https://github.com/Fediory/HVI-CIDNet) (CVPR 2025) that estimates the image’s noise covariance, carries it into the HVI colour space and uses it to suppress noise. The module adds 1,593 parameters.
+
+Trained and tested on LOL-v1 and LOL-v2, measured with PSNR, SSIM and LPIPS. Supervised by Dr. Navjot Singh at IIIT Allahabad. The code is not public.
+
+### Degrees
+
 
 - **M.Tech, Information Technology (Data Engineering)**, IIIT Allahabad, 2024 to 2026, CGPA 8.09
 - **B.Tech, Electronics and Communication**, UIT RGPV, Bhopal, 2020 to 2024, CGPA 7.75
