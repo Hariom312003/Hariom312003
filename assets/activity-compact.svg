@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="438" viewBox="0 0 420 438" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title>GitHub activity of Hariom312003</title>
-<desc>77 contributions in the last year. Languages in featured projects: Python 94.0%, JavaScript 2.7%, CSS 1.6%, HTML 0.7%, Other 1.1%.</desc>
+<desc>94 contributions in the last year. Languages in featured projects: Python 95.3%, JavaScript 2.1%, CSS 1.2%, HTML 0.5%, Other 0.8%.</desc>
 <style>.week{animation:rise .5s ease-out backwards}@keyframes rise{from{transform:translateY(7px)}}.bar{animation:grow 1.4s cubic-bezier(.2,.7,.2,1) backwards}@keyframes grow{from{transform:scaleX(.02)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x="0.5" y="0.5" width="419" height="437" rx="14" fill="#0d1326" stroke="#2a3558"/>
-<text x="14" y="30" font-size="17" font-weight="600" text-anchor="start" fill="#eaeefb">77 contributions in the last year</text>
-<text x="14" y="50" font-size="12" font-weight="400" text-anchor="start" fill="#9aa5c7">9 public repositories · as of 29 Dec 2026</text>
+<text x="14" y="30" font-size="17" font-weight="600" text-anchor="start" fill="#eaeefb">94 contributions in the last year</text>
+<text x="14" y="50" font-size="12" font-weight="400" text-anchor="start" fill="#9aa5c7">10 public repositories · as of 29 Dec 2026</text>
 <g class="week" style="animation-delay:0.00s">
 <rect x="42" y="78" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="42" y="91.6" width="11" height="11" rx="2" fill="#1a2342"/>
@@ -51,7 +51,7 @@
 <rect x="96.4" y="159.6" width="11" height="11" rx="2" fill="#1a2342"/>
 </g>
 <g class="week" style="animation-delay:0.10s">
-<rect x="110" y="78" width="11" height="11" rx="2" fill="#cb842f"/>
+<rect x="110" y="78" width="11" height="11" rx="2" fill="#ffb454"/>
 <rect x="110" y="91.6" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="110" y="105.2" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="110" y="118.8" width="11" height="11" rx="2" fill="#1a2342"/>
@@ -73,7 +73,7 @@
 <rect x="137.2" y="91.6" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="137.2" y="105.2" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="137.2" y="118.8" width="11" height="11" rx="2" fill="#1a2342"/>
-<rect x="137.2" y="132.4" width="11" height="11" rx="2" fill="#5b4228"/>
+<rect x="137.2" y="132.4" width="11" height="11" rx="2" fill="#93622c"/>
 <rect x="137.2" y="146" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="137.2" y="159.6" width="11" height="11" rx="2" fill="#1a2342"/>
 </g>
@@ -218,7 +218,7 @@
 <rect x="354.8" y="105.2" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="354.8" y="118.8" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="354.8" y="132.4" width="11" height="11" rx="2" fill="#1a2342"/>
-<rect x="354.8" y="146" width="11" height="11" rx="2" fill="#5b4228"/>
+<rect x="354.8" y="146" width="11" height="11" rx="2" fill="#93622c"/>
 <rect x="354.8" y="159.6" width="11" height="11" rx="2" fill="#1a2342"/>
 </g>
 <g class="week" style="animation-delay:0.48s">
@@ -235,7 +235,7 @@
 <rect x="382" y="91.6" width="11" height="11" rx="2" fill="#93622c"/>
 <rect x="382" y="105.2" width="11" height="11" rx="2" fill="#ffb454"/>
 <rect x="382" y="118.8" width="11" height="11" rx="2" fill="#cb842f"/>
-<rect x="382" y="132.4" width="11" height="11" rx="2" fill="#5b4228"/>
+<rect x="382" y="132.4" width="11" height="11" rx="2" fill="#93622c"/>
 <rect x="382" y="146" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="382" y="159.6" width="11" height="11" rx="2" fill="#1a2342"/>
 </g>
@@ -273,7 +273,7 @@
 <rect x="69.2" y="238" width="11" height="11" rx="2" fill="#5b4228"/>
 <rect x="69.2" y="251.6" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="69.2" y="265.2" width="11" height="11" rx="2" fill="#1a2342"/>
-<rect x="69.2" y="278.8" width="11" height="11" rx="2" fill="#5b4228"/>
+<rect x="69.2" y="278.8" width="11" height="11" rx="2" fill="#93622c"/>
 </g>
 <g class="week" style="animation-delay:0.58s">
 <rect x="82.8" y="197.2" width="11" height="11" rx="2" fill="#1a2342"/>
@@ -435,7 +435,7 @@
 <rect x="314" y="238" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="314" y="251.6" width="11" height="11" rx="2" fill="#1a2342"/>
 <rect x="314" y="265.2" width="11" height="11" rx="2" fill="#1a2342"/>
-<rect x="314" y="278.8" width="11" height="11" rx="2" fill="#cb842f"/>
+<rect x="314" y="278.8" width="11" height="11" rx="2" fill="#ffb454"/>
 </g>
 <g class="week" style="animation-delay:0.94s">
 <rect x="327.6" y="197.2" width="11" height="11" rx="2" fill="#1a2342"/>
@@ -507,20 +507,20 @@
 <text x="14" y="352.4" font-size="13" font-weight="600" text-anchor="start" fill="#eaeefb">Languages in featured projects</text>
 <clipPath id="bar"><rect x="14" y="364.4" width="392" height="10" rx="4"/></clipPath>
 <g clip-path="url(#bar)"><g class="bar" style="transform-origin:14px 0">
-<rect x="14.0" y="364.4" width="361.0" height="10" fill="#338ced"/>
-<rect x="377.0" y="364.4" width="10.4" height="10" fill="#e76624"/>
-<rect x="389.3" y="364.4" width="6.0" height="10" fill="#00a888"/>
-<rect x="397.4" y="364.4" width="2.6" height="10" fill="#d28e05"/>
-<rect x="402.0" y="364.4" width="4.0" height="10" fill="#6c77a0"/>
+<rect x="14.0" y="364.4" width="365.8" height="10" fill="#338ced"/>
+<rect x="381.8" y="364.4" width="8.2" height="10" fill="#e76624"/>
+<rect x="392.0" y="364.4" width="4.8" height="10" fill="#00a888"/>
+<rect x="398.8" y="364.4" width="2.0" height="10" fill="#d28e05"/>
+<rect x="402.8" y="364.4" width="3.2" height="10" fill="#6c77a0"/>
 </g></g>
 <circle cx="19" cy="394.4" r="5" fill="#338ced"/>
-<text x="30" y="398.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">Python 94.0%</text>
+<text x="30" y="398.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">Python 95.3%</text>
 <circle cx="143" cy="394.4" r="5" fill="#e76624"/>
-<text x="154" y="398.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">JavaScript 2.7%</text>
+<text x="154" y="398.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">JavaScript 2.1%</text>
 <circle cx="288" cy="394.4" r="5" fill="#00a888"/>
-<text x="299" y="398.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">CSS 1.6%</text>
+<text x="299" y="398.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">CSS 1.2%</text>
 <circle cx="19" cy="416.4" r="5" fill="#d28e05"/>
-<text x="30" y="420.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">HTML 0.7%</text>
+<text x="30" y="420.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">HTML 0.5%</text>
 <circle cx="122" cy="416.4" r="5" fill="#6c77a0"/>
-<text x="133" y="420.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">Other 1.1%</text>
+<text x="133" y="420.4" font-size="12" font-weight="400" text-anchor="start" fill="#eaeefb">Other 0.8%</text>
 </svg>
